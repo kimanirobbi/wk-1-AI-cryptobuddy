@@ -1,0 +1,26 @@
+# General
+.git
+.gitignore
+.vscode
+Dockerfile
+docker-compose*
+README*
+LICENSE
+
+# Node / Vite
+node_modules/
+.pnpm-store/
+.npm/
+.cache/
+.dist/
+dist/
+build/
+coverage/
+
+# Env / configs
+.env
+.env.*
+
+# OS/Editor
+.DS_Store
+Thumbs.db

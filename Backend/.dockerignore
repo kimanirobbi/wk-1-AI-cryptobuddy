@@ -1,0 +1,39 @@
+# General
+.git
+.gitignore
+.vscode
+Dockerfile
+docker-compose*
+README*
+LICENSE
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.venv/
+venv/
+ENV/
+.env
+.env.*
+
+# Packaging / build
+build/
+dist/
+.coverage
+htmlcov/
+pytest_cache/
+.pytest_cache/
+.mypy_cache/
+
+tmp/
+logs/
+*.log
+
+# OS/Editor
+.DS_Store
+Thumbs.db
